@@ -1,0 +1,43 @@
+# ENet networking commands
+
+39 commands (hosts, peers, packets, events) on the vendored ENet. Types: `%` integer, `#` float, `$` string; a leading type is the return type.
+
+- `ENetInitialize%()`
+- `ENetDeinitialize()`
+- `ENetVersion%()`
+- `ENetTime%()`
+- `ENetHostDestroy(host%)`
+- `ENetHostCheckEvents%(host%)`
+- `ENetHostFlush(host%)`
+- `ENetHostBroadcast(host%, channel%, packet%)`
+- `ENetHostCompress%(host%)`
+- `ENetHostBandwidthLimit(host%, in_bandwidth%, out_bandwidth%)`
+- `ENetHostChannelLimit(host%, limit%)`
+- `ENetHostPeerCount%(host%)`
+- `ENetHostConnectedPeers%(host%)`
+- `ENetHostPeer%(host%, index%)`
+- `ENetHostTotalSent%(host%)`
+- `ENetHostTotalReceived%(host%)`
+- `ENetEventPeer%()`
+- `ENetEventChannel%()`
+- `ENetEventData%()`
+- `ENetEventPacket%()`
+- `ENetPacketDestroy(packet%)`
+- `ENetPacketSize%(packet%)`
+- `ENetPacketFlags%(packet%)`
+- `ENetPacketBank%(packet%)`
+- `ENetPacketString$(packet%)`
+- `ENetPeerSend%(peer%, channel%, packet%)`
+- `ENetPeerReset(peer%)`
+- `ENetPeerPing(peer%)`
+- `ENetPeerPingInterval(peer%, milliseconds%)`
+- `ENetPeerTimeout(peer%, limit%, minimum%, maximum%)`
+- `ENetPeerThrottle(peer%, interval%, acceleration%, deceleration%)`
+- `ENetPeerState%(peer%)`
+- `ENetPeerIP$(peer%)`
+- `ENetPeerPort%(peer%)`
+- `ENetPeerRTT%(peer%)`
+- `ENetPeerPacketLoss%(peer%)`
+- `ENetPeerChannelCount%(peer%)`
+- `ENetPeerData%(peer%)`
+- `ENetPeerSetData(peer%, value%)`
