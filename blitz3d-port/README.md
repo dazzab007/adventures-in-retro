@@ -16,6 +16,8 @@ The classic Blitz3D language and runtime on **macOS (Intel)** and **Windows x64*
 ## Guides
 
 - [Command conventions](Command-Conventions.md)
+- [Architecture](Architecture.md): layers from BASIC source to back ends and how the back end is chosen
+- [Samples pack](Samples-Pack.md): all Xors3D samples, a voxel world and a menu with F10/F11/F12 and a tour
 - [Developer guide](Developer-Guide.md): building, testing, Windows CI, adding commands
 - [Other runtime commands](Blitz3D-Other-Commands.md)
 

@@ -12,5 +12,6 @@ Registered by the runtime but not in the original Blitz3D reference: additions o
 - `MeshCullBox(mesh%, x#, y#, z#, width#, height#, depth#)`
 - `MouseWait%()`
 - `Object()`
+- `RunProgram%(file$, title$)`
 - `RuntimeStats()`
 - `Stats3D#(type%)`
