@@ -24,7 +24,7 @@ there `RunProgram` looks for a `blitzcc` next to the executable, then at the env
 `Thumbs/` holds one picture per sample (taken from the Metal back end, 320 x 240) and `Descriptions.txt` one line of text per sample (`Category/name|text`); the menu shows both for the chosen sample.
 
 ## Layout
-`Source/Blitz3D/<Basic|Intermediate|Physics|Deprecated|Voxel>/*.bb` and `Media/` (meshes, textures, shaders) and `Source/Media/` keep the layout of the original distribution, so the relative paths inside the
+`Source/Blitz3D/<Basic|Intermediate|Physics|Deprecated|Voxel|Assets>/*.bb` and `Media/` (meshes, textures, shaders) and `Source/Media/` keep the layout of the original distribution, so the relative paths inside the
 samples (`..\xors3d.bb`, `../../../media/...`) work unchanged. `Source/Blitz3D/xors3d.bb` is the library (the same file as `xors3d/Xors3d.bb`).
 
 ## Changes to the original samples
@@ -41,6 +41,8 @@ samples (`..\xors3d.bb`, `../../../media/...`) work unchanged. `Source/Blitz3D/x
 **Intermediate** (6): Blocks, Droplets, Hexagons_hw_instancing, Hexagons_singlesurf, Holoscreen, Mirror
 
 **Voxel** (1): VoxelWorld
+
+**Assets** (1): CharacterShowcase (glTF characters with PBR materials, 43 retargeted clips, crossfades, layers, sun shadows; needs the CC0 packs in the repository `models/` folder or `BB_MODELS_DIR`)
 
 **Physics** (29): Attach-detach, Collision Filtering, Compound, Concave, ConcaveProxy, Damping - Angular, Damping - Linear, DisableSimulation, Domino, Domino2, Friction, Friction - Anisotropic, Joints - Balloons, Joints - D6, Joints - D6Spring, Joints - Hinge, Joints - HingeBridge1, Joints - HingeBridge2, Local Body, Local Force, Maze Trimesh, Raycast - Filtering, Raycast - Multiple, Raycast - Single, Restitution, Sensor, Simple Vehicle, Sleeping, Terrain
 

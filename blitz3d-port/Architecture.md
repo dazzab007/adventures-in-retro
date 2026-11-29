@@ -12,6 +12,7 @@ flowchart TD
     xors["Xors3D layer<br/>996 of 1034"]
     gfx["Gfx* modern<br/>MSAA, HDR, instancing"]
     vox["Vox* voxels"]
+    asset["Models, animation, PBR<br/>glTF / FBX (asset/)"]
     phys["Physics (Bullet)"]
     aud["Audio (SoLoud)"]
     net["Network (ENet)"]

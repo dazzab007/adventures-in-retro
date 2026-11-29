@@ -83,6 +83,7 @@
 
 **Engine**
 - [Gfx modern commands](Gfx-Modern-Commands.md)
+- [Models and animation](Asset-Commands.md)
 - [Voxel commands](Voxel-Commands.md)
 - [Voxel guide](Voxel-Guide.md)
 - [ENet](ENet-Networking.md)
