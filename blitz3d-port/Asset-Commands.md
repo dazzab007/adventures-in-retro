@@ -13,7 +13,9 @@ Modern model loading with PBR materials, skeletal animation (clips from the same
    PlayClip model,clip,speed#=1,loop=True,layer=0    CrossFade model,clip,seconds#,layer=0    StopClip model,layer=0,fade#=0
    SetClipWeight model,layer,w#   SetClipSpeed model,layer,s#   SetClipTime model,layer,t#   ClipTime#(model,layer)   SetLayerAdditive model,layer,on
    CreateBoneMask(model)  SetBoneMask mask,bone,weight#,recursive=True  SetLayerMask model,layer,mask  FreeBoneMask mask
-   FindBone(model,name$)  BoneName$(model,bone)  BoneCount(model)  AttachToBone entity,model,bone
+   FindBone(model,name$)  BoneName$(model,bone)  BoneCount(model)  AttachToBone entity,model,bone,x#=0,y#=0,z#=0   (offset in the bone's own axes)
+   SetPBR mesh,r#,g#,b#,metallic#,roughness#   give an ordinary mesh (CreateMesh, CreateCube ...) PBR lighting and shadows: colour 0..1 (times its vertex colours and texture 0), do not FreeEntity it afterwards
+   SetPBRTextures mesh,normalTexture,metalRoughTexture,occlusionTexture   texture handles from LoadTexture (0 = none)
    AddModelPart model,file$      skin another model file (clothes, armour, hair) onto the same skeleton
    MorphCount(model) MorphName$(model,i) FindMorph(model,name$) SetMorphWeight model,i,w#
    PBRSky zr#,zg#,zb#, hr#,hg#,hb#, gr#,gg#,gb#   zenith, horizon and ground colours of the sky that lights and reflects in every model (image based lighting)
